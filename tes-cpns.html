@@ -141,7 +141,8 @@ h2{font-size:1.5rem;margin-bottom:16px}
 .banner{background:var(--warn-bg);border:2.5px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:700;margin-bottom:14px}
 .bars{display:grid;gap:16px;margin-top:20px}
 .bar-row .lab{display:flex;justify-content:space-between;gap:10px;font-weight:800;margin-bottom:6px;flex-wrap:wrap}
-.track{height:20px;border-radius:999px;background:var(--soft);border:2.5px solid var(--line);overflow:hidden}
+.track{position:relative;height:20px;border-radius:999px;background:var(--soft);border:2.5px solid var(--line);overflow:hidden}
+.mark{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--ink)}
 .fill{height:100%;border-right:2.5px solid var(--line)}
 .fill.c-TWK{background:var(--twk)}.fill.c-TIU{background:var(--tiu)}.fill.c-TKP{background:var(--tkp)}
 .sub{font-size:.88rem;color:var(--muted);margin-top:4px}
@@ -283,6 +284,16 @@ K('Dalam rapat lintas instansi, pendapatmu berbeda dengan wakil instansi lain. S
 K('Kamu ditempatkan di daerah terpencil dengan fasilitas terbatas. Sikapmu…',[['Menerima dan beradaptasi, membangun hubungan dengan masyarakat, dan tetap bekerja optimal',5],['Menerima dan berusaha pindah setelah masa tugas',4],['Menerima sambil sering mengeluh',3],['Meminta mutasi secepatnya',2],['Menolak penempatan',1]],'Sosial budaya. ASN siap ditempatkan di mana pun dan menjadi bagian dari masyarakat setempat.');
 K('Isu SARA beredar di media sosial dan berpotensi memecah belah masyarakat. Sikapmu…',[['Tidak ikut menyebarkan, melaporkan konten ke platform, dan membagikan konten yang menyejukkan',5],['Tidak menyebarkan dan melaporkan konten',4],['Tidak berkomentar',3],['Mengomentari dengan nada marah',2],['Menyebarkan agar orang lain waspada',1]],'Anti radikalisme dan sosial budaya. Peran ASN adalah menjaga persatuan, bukan memperkeruh suasana.');
 K('Kamu mengetahui atasan langsungmu menyalahgunakan wewenang untuk keuntungan pribadi. Sikapmu…',[['Mengumpulkan bukti dan melapor lewat saluran pengaduan resmi',5],['Menegur atasan secara pribadi',4],['Menceritakannya pada rekan',3],['Diam demi keamanan karier',2],['Ikut menikmati keuntungannya',1]],'Integritas. Pelaporan lewat jalur resmi dan berbasis bukti melindungi pelapor sekaligus menegakkan aturan.');
+K('Warga menanyakan berkas yang sudah tiga minggu belum selesai, padahal standar layanan 14 hari. Sikapmu…',[['Meminta maaf, menelusuri berkas saat itu juga, menyampaikan perkiraan selesai, dan mencatat keterlambatan untuk dievaluasi',5],['Menelusuri berkas lalu memberi tahu perkiraan selesai',4],['Meminta warga menunggu karena masih diproses',3],['Mengatakan itu urusan bagian lain',2],['Meminta warga tidak bertanya terus karena mengganggu pekerjaan',1]],'Pelayanan publik. Pelayanan yang baik mengakui keterlambatan, memberi kepastian, dan memperbaiki prosesnya.');
+K('Kamu mengelola data pribadi warga dalam satu berkas. Rekan meminta berkas itu dikirim lewat aplikasi pesan pribadi agar cepat. Sikapmu…',[['Menolak, lalu mengirim lewat kanal resmi kantor dengan akses terbatas',5],['Mengirim dengan berkas diberi kata sandi',4],['Mengirim sebagian data yang diperlukan saja lewat pesan pribadi',3],['Mengirim karena rekan sendiri',2],['Mengunggah ke folder yang bisa dibuka semua orang',1]],'TIK. Data pribadi warga harus dilindungi, jadi dikirim lewat kanal resmi dengan akses yang dibatasi.');
+K('Dua rekan satu timmu berselisih sehingga suasana tim tegang. Sikapmu…',[['Menemui keduanya, mendengar masing-masing, dan membantu mencari titik temu demi tujuan tim',5],['Meminta atasan menengahi',4],['Tetap bekerja netral dan tidak terlibat',3],['Memihak rekan yang lebih dekat',2],['Menceritakan perselisihan itu ke rekan lain',1]],'Jejaring kerja. Menjadi penengah yang netral menjaga kerja sama tim tanpa memperbesar konflik.');
+K('Seorang rekan tidak mengikuti acara syukuran kantor karena keyakinannya berbeda, lalu sebagian rekan menyindirnya. Sikapmu…',[['Menegur sindiran dengan sopan, menghargai pilihannya, dan mengajaknya ikut bagian yang ia nyaman',5],['Menegur sindiran dengan sopan',4],['Mengalihkan pembicaraan',3],['Diam saja',2],['Ikut menyindir',1]],'Sosial budaya. Menghargai perbedaan keyakinan berarti berani meluruskan sikap yang merendahkan.');
+K('Target kerja bulan ini terancam tidak tercapai karena data dari unit lain belum lengkap. Sikapmu…',[['Menghubungi unit itu, menyepakati tenggat, dan melaporkan kendala beserta rencana perbaikan ke atasan',5],['Melaporkan kendala ke atasan dan menunggu arahan',4],['Mengerjakan bagian yang bisa dikerjakan lebih dulu',3],['Menunggu data datang',2],['Mengisi data dengan perkiraan sendiri agar target terlihat tercapai',1]],'Profesionalisme. Kendala diselesaikan lewat komunikasi, bukan dengan mengarang data.');
+K('Kenalanmu mengajak bergabung ke kelompok diskusi yang menyebut Pancasila sebagai dasar negara yang harus ditolak. Sikapmu…',[['Menolak, menjelaskan alasanmu menjaga Pancasila, dan melapor ke pihak berwenang bila ada ajakan yang menyimpang',5],['Menolak dan menjelaskan alasannya',4],['Menolak dengan alasan sedang sibuk',3],['Hadir sekali untuk melihat isinya',2],['Bergabung karena penasaran',1]],'Anti radikalisme. ASN memegang teguh Pancasila dan tidak ikut kelompok yang menolak dasar negara.');
+K('Warga membawa dokumen yang kurang lengkap dan memaksa agar tetap diproses. Sikapmu…',[['Menjelaskan dengan ramah persyaratan yang kurang beserta dasar aturannya, lalu membantu menyiapkan kekurangannya',5],['Menjelaskan persyaratan yang kurang dan meminta warga melengkapinya',4],['Mengarahkan warga bertemu atasan',3],['Memproses sementara dengan harapan nanti dilengkapi',2],['Memproses dengan imbalan tertentu',1]],'Pelayanan publik. Aturan ditegakkan dengan ramah dan tetap membantu warga menemukan jalan keluar.');
+K('Kamu ditugaskan pada pekerjaan yang bukan bidang keahlianmu. Sikapmu…',[['Menerima, mempelajari dasarnya, bertanya pada yang berpengalaman, dan mengerjakan sebaik mungkin',5],['Menerima dan meminta pendampingan penuh',4],['Menerima sambil menyampaikan keraguan',3],['Meminta ditukar dengan tugas yang sesuai keahlian',2],['Menolak',1]],'Profesionalisme. Kemauan belajar dan beradaptasi menunjukkan kompetensi yang terus berkembang.');
+K('Aplikasi kantor meminta kata sandi baru. Rekan menyarankan memakai kata sandi yang sama di semua akun agar mudah diingat. Sikapmu…',[['Membuat kata sandi unik dan kuat, lalu menyimpannya di pengelola kata sandi atau tempat yang aman',5],['Membuat kata sandi unik dan mencatatnya di buku pribadi yang aman',4],['Memakai kata sandi kuat yang sama untuk beberapa akun',3],['Memakai tanggal lahir agar mudah diingat',2],['Memakai kata sandi yang sama dengan rekan agar bisa saling mengakses',1]],'TIK. Kata sandi yang unik dan kuat melindungi akun dan data kantor dari penyalahgunaan.');
+K('Ada kesempatan promosi jabatan yang juga diminati rekan sekantormu, dan kamu ingin ikut. Sikapmu…',[['Ikut seleksi secara sehat, menyiapkan kompetensi, dan tetap menghargai rekan selama prosesnya',5],['Ikut seleksi dan memberi tahu rekan tentang kesempatan itu',4],['Ikut seleksi tanpa memberi tahu rekan',3],['Tidak ikut agar tidak bersaing dengan rekan',2],['Menjatuhkan nama rekan di depan atasan',1]],'Jejaring kerja. Bersaing secara sehat menjaga hubungan kerja dan keadilan dalam seleksi.');
 /* BANK-END */
 
 var CATS={
@@ -291,8 +302,21 @@ var CATS={
   TKP:{name:'Tes Karakteristik Pribadi',desc:'Situasi kerja sehari-hari. Tidak ada salah mutlak, tiap pilihan bernilai 1 sampai 5.'}
 };
 var ORDER=['TWK','TIU','TKP'];
+/* PASS-START */
+var MIN={TWK:65,TIU:80,TKP:166};
+function verdict(by){
+  var out={cats:{},fail:[],pass:true,total:0,totalMin:0};
+  ORDER.forEach(function(c){
+    var sc=by[c].sc,ok=sc>=MIN[c];
+    out.cats[c]={sc:sc,min:MIN[c],ok:ok};
+    out.total+=sc;out.totalMin+=MIN[c];
+    if(!ok){out.fail.push(c);out.pass=false;}
+  });
+  return out;
+}
+/* PASS-END */
 var L='ABCDE';
-var DUR=110*60000;
+var DUR=100*60000;
 var KEY='siap-skd-last';
 var app=document.getElementById('app');
 var S=null, view='home', timer=null;
@@ -331,7 +355,7 @@ function finish(auto){
   if(S.mode==='sim')S.spent=Math.min(DUR,DUR-Math.max(0,S.end-Date.now()));
   S.auto=!!auto;S.confirm=false;view='result';
   var r=calc();
-  if(S.mode==='sim')saveLast({t:r.total,m:r.max,d:Date.now()});
+  if(S.mode==='sim')saveLast({t:r.total,m:r.max,d:Date.now(),p:verdict(r.by).pass});
   render();window.scrollTo(0,0);
 }
 function calc(){
@@ -396,9 +420,9 @@ function explHtml(it){
 
 function home(){
   var last=loadLast();
-  var lastTxt=last?'Skor simulasi terakhirmu: '+last.t+' dari '+last.m+' ('+new Date(last.d).toLocaleDateString('id-ID',{day:'numeric',month:'short'})+')':'';
+  var lastTxt=last?'Skor simulasi terakhirmu: '+last.t+' dari '+last.m+(last.p===true?', lulus':last.p===false?', gugur':'')+' ('+new Date(last.d).toLocaleDateString('id-ID',{day:'numeric',month:'short'})+')':'';
   var cats=ORDER.map(function(c){
-    return '<div class="cat"><div class="top-row"><span class="badge c-'+c+'">'+c+'</span><b>'+count(c)+' soal</b></div><h3>'+CATS[c].name+'</h3><p>'+CATS[c].desc+'</p><button class="btn alt sm" data-act="start-cat" data-c="'+c+'">Latih '+c+' saja</button></div>';
+    return '<div class="cat"><div class="top-row"><span class="badge c-'+c+'">'+c+'</span><b>'+count(c)+' soal</b></div><h3>'+CATS[c].name+'</h3><p>'+CATS[c].desc+' Ambang batas '+MIN[c]+' dari '+(count(c)*5)+'.</p><button class="btn alt sm" data-act="start-cat" data-c="'+c+'">Latih '+c+' saja</button></div>';
   }).join('');
   var rows=ORDER.map(function(c){return '<li><span class="badge c-'+c+'">'+c+'</span>'+CATS[c].name.replace('Tes ','')+'<span class="cnt">'+count(c)+'</span></li>';}).join('');
   return topbar('<div class="brand"><span class="logo">S</span>Siap SKD</div>')+
@@ -406,9 +430,9 @@ function home(){
   '<h1>Latihan SKD yang <span class="hl">terasa seperti tes sungguhan</span></h1>'+
   '<p class="lead">Kerjakan soal TWK, TIU, dan TKP dengan timer berjalan. Setiap jawaban yang keliru dilengkapi pembahasan, lalu kamu bisa mengulang soal yang belum tepat.</p>'+
   '<div class="cta"><button class="btn big" data-act="start-sim">Mulai simulasi</button>'+(lastTxt?'<span class="last">'+lastTxt+'</span>':'')+'</div></div>'+
-  '<div class="ticket"><div class="t-top"><div class="t-big">'+BANK.length+'<small>soal</small></div><div class="t-big">110<small>menit</small></div></div><ul class="t-list">'+rows+'</ul></div></section>'+
+  '<div class="ticket"><div class="t-top"><div class="t-big">'+BANK.length+'<small>soal</small></div><div class="t-big">100<small>menit</small></div></div><ul class="t-list">'+rows+'</ul></div></section>'+
   '<section><h2>Atau latih satu kategori</h2><div class="cats">'+cats+'</div><p class="note" style="margin-top:-4px">Mode latihan tidak memakai timer dan langsung menampilkan pembahasan setelah kamu memilih jawaban.</p></section>'+
-  '<p class="note" style="margin-top:20px"><b>Tentang format.</b> Simulasi di sini memakai 100 soal dalam 110 menit (TWK 30, TIU 35, TKP 35). Tes SKD resmi memakai 110 soal dalam 100 menit, dengan TKP 45 soal. Skor TWK dan TIU: benar 5, salah 0. Skor TKP: tiap pilihan bernilai 1 sampai 5. Soal di sini adalah soal latihan buatan sendiri, bukan soal tes asli, dan ambang kelulusan resmi ditetapkan panitia tiap periode.</p></main>';
+  '<p class="note" style="margin-top:20px"><b>Format mengikuti SKD resmi.</b> 110 soal dalam 100 menit: TWK 30, TIU 35, TKP 45. Skor TWK dan TIU: benar 5, salah 0. Skor TKP: tiap pilihan bernilai 1 sampai 5. Ambang batas per kategori: TWK 65 dari 150, TIU 80 dari 175, TKP 166 dari 225, dengan total minimal 311 dari 550. Jika satu kategori saja di bawah ambang, hasilnya gugur. Soal di sini adalah soal latihan buatan sendiri, bukan soal tes asli, dan ambang batas bisa berubah tiap periode, jadi cek pengumuman resmi.</p></main>';
 }
 
 function exam(){
@@ -453,25 +477,47 @@ function exam(){
 }
 
 function result(){
-  var r=calc(),pct=Math.round(r.total/r.max*100);
+  var r=calc(),v=verdict(r.by),sim=S.mode==='sim';
   var notOk=S.items.filter(function(i){return status(i)!=='ok';}).length;
-  var msg=pct>=80?['Mantap sekali!','Penguasaanmu sudah kuat. Cek pembahasan soal yang masih meleset supaya makin rapi.']:pct>=60?['Bagus, tinggal diasah.','Fondasinya sudah ada. Pembahasan di bawah akan menunjukkan bagian yang paling layak diulang.']:['Awal yang baik.','Skor ini bahan belajar, bukan penilaian. Baca pembahasan, lalu ulangi soal yang belum tepat.'];
+  var msg,tag=null;
+  if(sim){
+    if(v.pass){
+      msg=['Semua ambang batas terpenuhi','Total '+r.total+' dari '+r.max+', di atas minimal '+v.totalMin+'. Tetap baca pembahasan supaya nilaimu aman di hari tes.'];tag='ok';
+    }else{
+      var fl=v.fail.map(function(c){var x=v.cats[c];return c+' kurang '+(x.min-x.sc)+' poin dari ambang '+x.min;}).join(', ');
+      msg=['Ada ambang batas yang belum terpenuhi',fl+'.'+(r.total>=v.totalMin?' Total '+r.total+' sudah di atas '+v.totalMin+', tetapi tiap kategori harus memenuhi ambangnya sendiri.':' Total minimal yang dibutuhkan adalah '+v.totalMin+'.')];tag='no';
+    }
+  }else if(S.mode==='cat'){
+    var x=v.cats[S.cat],mx=r.by[S.cat].max;
+    msg=x.ok?['Ambang batas '+S.cat+' terpenuhi',S.cat+' '+x.sc+' dari '+mx+', minimal '+x.min+'.']:['Ambang batas '+S.cat+' belum terpenuhi',S.cat+' '+x.sc+' dari '+mx+'. Kurang '+(x.min-x.sc)+' poin dari minimal '+x.min+'.'];
+    tag=x.ok?'ok':'no';
+  }else{
+    msg=['Terus diasah','Baca pembahasan, lalu ulangi soal yang belum tepat sampai terasa mantap.'];
+  }
+  var tagHtml=tag?'<span class="pill '+(tag==='ok'?'ok':'salah')+'">'+(sim?(tag==='ok'?'Lulus':'Gugur'):(tag==='ok'?'Memenuhi ambang':'Di bawah ambang'))+'</span>':'';
   var bars=ORDER.filter(function(c){return r.by[c].n>0;}).map(function(c){
     var b=r.by[c],p=Math.round(b.sc/b.max*100);
     var sub=c==='TKP'?'Pilihan terbaik '+b.ok+' dari '+b.n+' soal':'Benar '+b.ok+' dari '+b.n+' soal';
     if(b.skip)sub+=' · '+b.skip+' kosong';
-    return '<div class="bar-row"><div class="lab"><span><span class="badge c-'+c+'">'+c+'</span> '+CATS[c].name.replace('Tes ','')+'</span><span>'+b.sc+' / '+b.max+'</span></div><div class="track"><div class="fill c-'+c+'" style="width:'+p+'%"></div></div><div class="sub">'+sub+'</div></div>';
+    var mk='',st='';
+    if(S.mode!=='retry'&&b.n===count(c)){
+      var y=v.cats[c];
+      mk='<div class="mark" style="left:'+(MIN[c]/b.max*100)+'%" title="Ambang '+MIN[c]+'"></div>';
+      st=' <span class="pill '+(y.ok?'ok':'salah')+'">'+(y.ok?'Memenuhi':'Di bawah ambang')+'</span>';
+      sub+=' · ambang '+MIN[c];
+    }
+    return '<div class="bar-row"><div class="lab"><span><span class="badge c-'+c+'">'+c+'</span> '+CATS[c].name.replace('Tes ','')+st+'</span><span>'+b.sc+' / '+b.max+'</span></div><div class="track"><div class="fill c-'+c+'" style="width:'+p+'%"></div>'+mk+'</div><div class="sub">'+sub+'</div></div>';
   }).join('');
-  var time=S.mode==='sim'?'<span>Waktu terpakai <b>'+Math.floor(S.spent/60000)+' menit</b></span>':'';
+  var time=sim?'<span>Waktu terpakai <b>'+Math.floor(S.spent/60000)+' menit</b></span>':'';
   return topbar('<div class="brand"><span class="logo">S</span>Siap SKD</div><span class="mode">Hasil</span>')+
   '<main class="wrap"><div class="card">'+(S.auto?'<div class="banner">Waktu habis. Jawabanmu dikumpulkan otomatis.</div>':'')+
-  '<div class="score"><div class="big">'+r.total+'<small> / '+r.max+'</small></div><div><h2 style="margin-bottom:6px">'+msg[0]+'</h2><div style="max-width:32em">'+msg[1]+'</div></div></div>'+
+  '<div class="score"><div class="big">'+r.total+'<small> / '+r.max+'</small></div><div>'+tagHtml+'<h2 style="margin:8px 0 6px">'+msg[0]+'</h2><div style="max-width:34em">'+msg[1]+'</div></div></div>'+
   '<div class="bars">'+bars+'</div>'+
   '<div class="stats"><span>Terjawab <b>'+r.answered+'/'+S.items.length+'</b></span>'+time+'<span>Belum tepat <b>'+notOk+'</b></span></div>'+
   '<div class="acts"><button class="btn" data-act="review">Lihat pembahasan</button>'+
   (notOk?'<button class="btn alt" data-act="retry">Ulangi '+notOk+' soal yang belum tepat</button>':'')+
   '<button class="btn alt" data-act="home">Kembali ke beranda</button></div>'+
-  '<p class="sub" style="margin-top:16px">Skor ini patokan latihan. Ambang kelulusan resmi berbeda tiap periode dan dihitung pada komposisi soal tes asli.</p></div></main>';
+  '<p class="sub" style="margin-top:16px">Garis tebal pada batang menandai ambang batas tiap kategori (TWK 65, TIU 80, TKP 166). Ambang bisa berubah tiap periode, jadi cek pengumuman resmi sebelum tes.</p></div></main>';
 }
 
 function review(){
